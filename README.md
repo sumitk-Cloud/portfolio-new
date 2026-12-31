@@ -45,7 +45,7 @@ Developer → Git Push → GitHub Repository → GitHub Actions Workflow → AWS
 
 ![](screenshots/portfolio.png)
 
-**Live Website:** [View My Portfolio](http://portfoliogit.s3-website.ap-south-1.amazonaws.com)
+**Live Website:** [View My Portfolio]https://protfolio-gitaction.s3.ap-south-1.amazonaws.com/index.html)
 
 ### 2. GitHub Actions CI/CD 
 
